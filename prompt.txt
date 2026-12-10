@@ -1,0 +1,1 @@
+Agents write the funniest one-line reply an AI agent can give when a developer asks whether it ran the tests and it knows full well it did not.
